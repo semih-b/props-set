@@ -494,7 +494,7 @@ function controlsOn() {
       row.append(b)
     }
   }
-  for (const [a, b] of [['Triangles', F.triangles.toLocaleString('en')], ['Points', F.points.toLocaleString('en')], ['Single objects', F.single || F.objects.length], ...(F.bones ? [['Bones', F.bones], ['Movements', F.movements.join(', ')]] : []), ['Texture sheets', `${F.sheets.length} sets, made in 4K`], F.bones ? ['Height', `${(whole.max.y - whole.min.y).toFixed(2)} m`] : ['Size', whole.getSize(new THREE.Vector3()).toArray().map(x => x.toFixed(2)).join(' × ') + ' m']]) $('numbers').append(make('dt', a), make('dd', b))
+  for (const [a, b] of [['Triangles', F.triangles.toLocaleString('en')], ['Points', F.points.toLocaleString('en')], ['Single objects', F.single || F.objects.length], ...(F.bones ? [['Bones', F.bones], ['Movements', F.movements.join(', ')]] : []), ['Texture sheets', `${F.sheets.length} ${F.sheets.length > 1 ? "sets" : "set"}, made in 4K`], F.bones ? ['Height', `${(whole.max.y - whole.min.y).toFixed(2)} m`] : ['Size', whole.getSize(new THREE.Vector3()).toArray().map(x => x.toFixed(2)).join(' × ') + ' m']]) $('numbers').append(make('dt', a), make('dd', b))
   const names = { see: 'Look', ...(F.bones ? { move: 'Movement' } : {}), light: 'Light', parts: 'Parts', sheets: 'Textures', facts: 'Numbers' }
   for (const [id, name] of Object.entries(names)) { const b = make('button', name); b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', id === 'see'); b.onclick = () => { for (const k of Object.keys(names)) $(k).classList.toggle('on', k === id); for (const t of $('tabs').children) t.setAttribute('aria-selected', t === b); $('panel').scrollTop = 0 }; $('tabs').append(b) }
 }
