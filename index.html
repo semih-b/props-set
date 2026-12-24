@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbour props in 3D</title>
+<meta name="description" content="6 original game props from an old harbour, to turn around and take apart in the browser.">
+<meta property="og:type" content="website"><meta property="og:title" content="Harbour props in 3D"><meta property="og:description" content="6 original game props from an old harbour, to turn around and take apart in the browser.">
+<meta property="og:url" content="https://semih-b.github.io/props-set/"><meta property="og:image" content="https://semih-b.github.io/props-set/media/bell_front.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--room:#121514;--card:#1d2221;--line:#414a46;--ink:#f1ecdf;--soft:#b9bbaf;--cloth:#d6c39a;--scarf:#df6a4f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--room);color:var(--ink);font:17px/1.5 Barlow,"Segoe UI",system-ui,sans-serif}
+header,main,footer{max-width:1440px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+header{padding-top:clamp(32px,6vw,72px)}
+h1,strong{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.02}
+h1{font-size:clamp(44px,8vw,92px);margin:0 0 14px;text-wrap:balance}
+header p{margin:0 0 32px;max-width:54ch;font-size:clamp(17px,1.6vw,20px);color:var(--soft)}
+#worlds{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 24px}
+button{font:inherit;color:inherit;min-height:44px;padding:6px 16px;border:1px solid var(--line);border-radius:4px;background:none;cursor:pointer}
+button:hover{border-color:var(--cloth)}button[aria-pressed=true]{background:var(--cloth);border-color:var(--cloth);color:#1d2221;font-weight:600}
+:focus-visible{outline:3px solid var(--scarf);outline-offset:3px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:36px 20px}
+li a{display:block;color:inherit;text-decoration:none}
+.pic{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:#08090a;margin-bottom:14px}
+.pic img,.pic video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.pic video{opacity:0;transition:opacity .25s}.pic video.on{opacity:1}
+.pic::after{content:"Open in 3D";position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:4px;background:#121514e6;font-weight:600;font-size:15px}
+li a:hover .pic::after,li a:focus-visible .pic::after{background:var(--cloth);color:#1d2221}
+strong{display:block;font-size:30px}em{display:block;font-style:normal;color:var(--cloth)}
+li p{margin:8px 0 0;color:var(--soft);font-size:16px}
+footer{margin-top:64px;padding-block:28px 48px;border-top:1px solid var(--line);color:var(--soft);font-size:16px}footer p{margin:0;max-width:70ch}
+[hidden]{display:none!important}
+@media(max-width:560px){ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}strong{font-size:24px}li p{display:none}.pic::after{left:8px;bottom:8px;padding:4px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>6 harbour props in 3D</h1>
+<p>Original game props from the harbour of a small town, early 19th century. Open one to turn it around, take it apart and look at every texture.</p>
+</header>
+<main><ul id="cards">
+<li data-world="Metal"><a href="bell/"><span class="pic"><img src="media/bell_front.jpg" alt=""  style="object-position:50% 50%"><video src="media/bell_film.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span>
+<strong>The Harbour Bell</strong><em>Bronze in an oak frame</em></a><p>Saved from a wreck and hung ashore in 1827, in a frame of salvaged oak. A forged hook on the beam carries a lantern, so that the rope can be found at night.</p></li>
+<li data-world="Metal"><a href="lamp/"><span class="pic"><img src="media/lamp_front.jpg" alt=""  style="object-position:50% 50%"><video src="media/lamp_film.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span>
+<strong>The Mole Lamp</strong><em>A signal lamp with a shutter</em></a><p>It stood on the same stone every night from 1811 to 1867 and called to boats with a shutter worked by hand. A gale broke the first lens, so the present one is a little too small.</p></li>
+<li data-world="Stone"><a href="grindstone/"><span class="pic"><img src="media/grindstone_front.jpg" alt=""  style="object-position:50% 50%"></span>
+<strong>The Grit-Trap Grindstone</strong><em>A sandstone wheel in an elm trough</em></a><p>The wheel is a rejected millstone, cut down in a small boatyard in 1811. Grit settles in a box below the trough and does not get back onto the stone.</p></li>
+<li data-world="Wood"><a href="compass/"><span class="pic"><img src="media/compass_front.jpg" alt=""  style="object-position:50% 50%"></span>
+<strong>The Widow&#x27;s Compass</strong><em>A boat compass in its box</em></a><p>A joiner made it for his own pilot boat around 1812. After his death his daughter kept it in her window and waxed the box every spring.</p></li>
+<li data-world="Wood"><a href="cask/"><span class="pic"><img src="media/cask_front.jpg" alt="" loading="lazy" style="object-position:50% 50%"></span>
+<strong>The Bothy Firkin</strong><em>A cask with copper hoops</em></a><p>It held rum, water, lemon and sugar for people who waited for the ferry. Lemon eats iron, so the cooper used copper. The cradle was cut from the frames of a wrecked boat.</p></li>
+<li data-world="Metal"><a href="grapnel/"><span class="pic"><img src="media/grapnel_front.jpg" alt="" loading="lazy" style="object-position:50% 50%"><video src="media/grapnel_film.mp4" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span>
+<strong>The Shingle Grapnel</strong><em>A forged anchor with four arms</em></a><p>A harbour smith gave it cupped palms that bite into shingle. For years it searched the bottom for lost mooring stones and anchors.</p></li>
+</ul></main>
+<footer><p>Designed, modelled and textured by an AI model, DeepSeek, which wrote a Blender script for every single part. What you see here are light web versions of the models.</p></footer>
+<script>
+const chips = document.querySelectorAll('#worlds button'), cards = document.querySelectorAll('#cards li')
+chips.forEach(b => { b.onclick = () => { chips.forEach(x => x.setAttribute('aria-pressed', x === b)); cards.forEach(c => { c.hidden = !!b.dataset.world && c.dataset.world !== b.dataset.world }) } })
+if (matchMedia('(hover:hover)').matches && !matchMedia('(prefers-reduced-motion:reduce)').matches) cards.forEach(c => {
+  const a = c.querySelector('a'), v = c.querySelector('video')
+  if (!v) return
+  const on = () => v.play().then(() => v.classList.add('on')).catch(() => {}), off = () => { v.classList.remove('on'); v.pause() }
+  a.addEventListener('pointerenter', on); a.addEventListener('pointerleave', off); a.addEventListener('focus', on); a.addEventListener('blur', off)
+})
+</script>
+</body>
+</html>
