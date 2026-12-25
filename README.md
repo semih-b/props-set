@@ -1,6 +1,6 @@
-# Harbour props in 3D
+# Props set in 3D
 
-A static website with original game props from an old harbour. The start page shows all of them. Every prop has its own page with a 3D viewer: turn, zoom, switch between finished look, clay and the single texture maps, show the wireframe, hide parts.
+A static website with original game props, each from a game world. The start page shows all of them. Every prop has its own page with a 3D viewer: turn, zoom, switch between finished look, clay and the single texture maps, show the wireframe, hide parts.
 
 The props were designed, modelled and textured by an AI model (DeepSeek) that writes Blender scripts. These are light web versions: the models as they are, the textures in 1K and 2K instead of 4K.
 
